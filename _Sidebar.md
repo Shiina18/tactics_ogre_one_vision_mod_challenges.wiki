@@ -1,0 +1,4 @@
+- [Reviews on vanilla](https://github.com/Shiina18/tactics_ogre_one_vision_mod_challenges/wiki/Reviews-on-vanilla)
+- [Stats and damage calculation manual](https://github.com/Shiina18/tactics_ogre_one_vision_mod_challenges/wiki/Stats-and-damage-calculation-manual)
+- [Useful Utils](https://github.com/Shiina18/tactics_ogre_one_vision_mod_challenges/wiki/Useful-Utils)
+- [Cheatcode generator](https://github.com/Shiina18/tactics_ogre_one_vision_mod_challenges/wiki/Cheatcode-generator)
