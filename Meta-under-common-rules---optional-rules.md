@@ -41,7 +41,7 @@ Swordmaster: Swordmaster, Blade Knight
 
 - Light magic: Familiar, **Light Dragon**, Princess
 - ~~Ease: Paragon~~
-- Cleansing (aow): Swordmaster, ~~Bard~~
+- Liberty Dance: Swordmaster, ~~Bard~~
 - Distill Remedy: Warlock
 - Lingering Kiss: Familiar
 
@@ -52,7 +52,7 @@ Recall that some common options are banned in Class Clause Plus.
 - Oblivion: Warlock-like, ~~Summoner~~
 - Blowgun: Archer, Ninja, **Rogue**, Tamer, Ranger, Vartan, Patriarch, Familiar, ~~Headhunter~~
 - Tainted Love: Necro-like
-- Seduction (high level): Swordmaster, ~~Paragon, Bard~~
+- Demonpetal Dance: Swordmaster, ~~Paragon, Bard~~
 - Lockdown: Jugg, Geomancer
 - Sacred Breath: Light Dragon, ~~Dragonborn~~
 - Niche
@@ -68,6 +68,12 @@ Recall that some common options are banned in Class Clause Plus.
     - Stinky Feet: Cyclops
 - Finishers
     - Dagger, 2H Sword, 1H Katana, Cudgel, Whip, Bow
+
+## TP control
+
+- Weapons: 1H/2H Katana, Hammer, Sidearm
+- Spells: Frostbite, Drain Power, Abyss, Soul Harvest, Curse (necro), Macabre Dance, Botany Primer
+- Fire Dragon
 
 ## Anti-undead
 
