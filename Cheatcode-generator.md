@@ -88,4 +88,17 @@ max_hp([14, 15, 16, 17, 18], 999)
 Other useful codes.
 
 - [unlearn spell](https://www.tapatalk.com/groups/tactics_ogre_forums/unlearn-spell-codes-t936.html)
+
+```
+_C1 Unlearn All Spells Character Slot 1
+_L 0x802d8586 0x00210001
+_L 0x00000000 0x00000000
+
+_C1 Unlearn All Spells Character Slot 2
+_L 0x802d8a12 0x00210001
+_L 0x00000000 0x00000000
+
+apparently you get from 1 character to another by adding 48c to 0x802d8586.
+```
+
 - [in-battle modification](https://www.tapatalk.com/groups/tactics_ogre_forums/cwcheats-database-t964-s120.html#p31653)
