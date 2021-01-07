@@ -75,6 +75,14 @@ Recall that some common options are banned in Class Clause Plus.
 - Spells: Frostbite, Drain Power, Abyss, Soul Harvest, Curse (necro), Macabre Dance, Botany Primer
 - Fire Dragon
 
+## MP control
+
+- Absorb MP
+- Weapons: Claw, Dagger
+- Spells: AOW, Drain Mind, Brainrot
+- Devor: Sage
+- Silence: Blowgun, Shield, Spear, Fusil
+
 ## Anti-undead
 
 No Exorcism users!
