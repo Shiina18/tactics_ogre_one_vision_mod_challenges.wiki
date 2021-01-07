@@ -1,3 +1,5 @@
+0.970a
+
 Recall that Lord, Knight, White Knight, Paladin, Terror Knight, Knight Commander, Angel Knight, Undead, Cleric and Priest are banned by Class Clause Plus.
 
 Since I'm still in the middle of path C before new game plus, I don't have legal access to some unique classes, and I won't use them. I also don't have Hydra and Warden.
@@ -82,6 +84,16 @@ Recall that some common options are banned in Class Clause Plus.
 - Spells: AOW, Drain Mind, Brainrot
 - Devor: Sage
 - Silence: Blowgun, Shield, Spear, Fusil
+
+## RT delay
+
+- Slow: Axe, Blowgun, Headwind, Slow, AOW, Primer
+- Weapons: Bow, Hammer, Fusil
+- Spells: Abyss
+- Mindblast: Witch
+- Vampiric Kiss: Trickster
+- Breath: Earth (delay), Water (slow)
+- Black Mucus, Aqua Bubble: Octopus
 
 ## Anti-undead
 
