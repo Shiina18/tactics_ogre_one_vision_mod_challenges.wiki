@@ -102,3 +102,4 @@ apparently you get from 1 character to another by adding 48c to 0x802d8586.
 ```
 
 - [in-battle modification](https://www.tapatalk.com/groups/tactics_ogre_forums/cwcheats-database-t964-s120.html#p31653)
+- [other codes](https://nichegamescom.wordpress.com/2019/04/08/tactics-ogre-cheat-codes/)
