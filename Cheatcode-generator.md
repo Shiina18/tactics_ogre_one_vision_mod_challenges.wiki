@@ -101,5 +101,16 @@ _L 0x00000000 0x00000000
 apparently you get from 1 character to another by adding 48c to 0x802d8586.
 ```
 
+```python
+def unlearn_spells(units):
+    print(f'_C1 Unlearn All Spells Character Slot {units}')
+    for u in units:
+        loc = hex(0x802d8586 + 0x48c*(u-1))
+        print(f'_L {loc} 0x00210001')
+        print('_L 0x00000000 0x00000000')
+        
+unlearn_spells(list(range(1, 51)))
+```
+
 - [in-battle modification](https://www.tapatalk.com/groups/tactics_ogre_forums/cwcheats-database-t964-s120.html#p31653)
 - [other codes](https://nichegamescom.wordpress.com/2019/04/08/tactics-ogre-cheat-codes/)
