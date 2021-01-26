@@ -60,7 +60,7 @@ regenerate: about 10 times in total
 
 - weather
 
-|        | sunny | cloudy | light rain/snow | rain/snow | heavy rain/snow |
+| acc       | sunny | cloudy | light rain/snow | rain/snow | heavy rain/snow |
 | ------ | ----- | ------ | --------------- | --------- | --------------- |
 | melee  | 0%    | -10%   | -10%            | -20%      | -30%            |
 | ranged | 0%    | -10%   | -20%            | -35%      | -50%            |
