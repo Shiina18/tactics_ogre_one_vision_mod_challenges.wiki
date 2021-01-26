@@ -58,6 +58,13 @@ regenerate: about 10 times in total
 - XX Ward / Absorb MP can be used to deal with Decoy. (2020/8/30)
 - [Damage calculation manual](https://github.com/Shiina18/tactics_ogre_one_vision_mod_challenges/wiki/Stats-and-damage-calculation-manual) (2020/9/18)
 
+- weather
+
+|        | sunny | cloudy | light rain/snow | rain/snow | heavy rain/snow |
+| ------ | ----- | ------ | --------------- | --------- | --------------- |
+| melee  | 0%    | -10%   | -10%            | -20%      | -30%            |
+| ranged | 0%    | -10%   | -20%            | -35%      | -50%            |
+
 2020/9/30
 - [小ネタ・裏技 - タクティクスオウガ 運命の輪 攻略Wiki](http://masterwiki.net/tacticsogre/?%BE%AE%A5ͥ%BF%A1%A6΢%B5%BB#l4ad1fd8)
 - Stun reduces evasion by 20%, both melee and ranged.
