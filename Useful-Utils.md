@@ -53,7 +53,7 @@ regenerate: about 10 times in total
 - Enmies don't know if a unit has steadfast or not, so they always try to push back units (typically using a shield) standing near the pit. We can leverage this and deploy units with steadfast near the pit so that AI tends to use shields to hit them.
 - Faces (provided by raics)
 
-![Provided by raics](https://shiina18.github.io/assets/posts/images/20200830162245957_10041.png)
+![Provided by raics](https://github.com/Shiina18/tactics_ogre_one_vision_mod_challenges/blob/master/assets/images/20200830162245957_10041.png)
 
 - XX Ward / Absorb MP can be used to deal with Decoy. (2020/8/30)
 - [Damage calculation manual](https://github.com/Shiina18/tactics_ogre_one_vision_mod_challenges/wiki/Stats-and-damage-calculation-manual) (2020/9/18)
