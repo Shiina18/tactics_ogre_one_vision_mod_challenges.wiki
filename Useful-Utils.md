@@ -74,12 +74,10 @@ regenerate: about 10 times in total
 - Rampart aura is active on tiles with elve difference <= 3.
 
 
-![](https://github.com/Shiina18/tactics_ogre_one_vision_mod_challenges/blob/master/assets/images/0_034.jpg)
-![](https://github.com/Shiina18/tactics_ogre_one_vision_mod_challenges/blob/master/assets/images/0_056.jpg)
+![](https://github.com/Shiina18/tactics_ogre_one_vision_mod_challenges/blob/master/assets/images/Snipaste_2021-01-26_14-55-40.png)
+![](https://github.com/Shiina18/tactics_ogre_one_vision_mod_challenges/blob/master/assets/images/Snipaste_2021-01-26_14-56-13.png)
 ![](https://github.com/Shiina18/tactics_ogre_one_vision_mod_challenges/blob/master/assets/images/0_059.jpg)
-![](https://github.com/Shiina18/tactics_ogre_one_vision_mod_challenges/blob/master/assets/images/0_060.jpg)
-![](https://github.com/Shiina18/tactics_ogre_one_vision_mod_challenges/blob/master/assets/images/0_061.jpg)
-![](https://github.com/Shiina18/tactics_ogre_one_vision_mod_challenges/blob/master/assets/images/0_062.jpg)
-![](https://github.com/Shiina18/tactics_ogre_one_vision_mod_challenges/blob/master/assets/images/0_064.jpg)
-![](https://github.com/Shiina18/tactics_ogre_one_vision_mod_challenges/blob/master/assets/images/0_065.jpg)
-![](https://github.com/Shiina18/tactics_ogre_one_vision_mod_challenges/blob/master/assets/images/0_068.jpg)
+![](https://github.com/Shiina18/tactics_ogre_one_vision_mod_challenges/blob/master/assets/images/Snipaste_2021-01-26_14-56-46.png)
+![](https://github.com/Shiina18/tactics_ogre_one_vision_mod_challenges/blob/master/assets/images/Snipaste_2021-01-26_14-57-23.png)
+![](https://github.com/Shiina18/tactics_ogre_one_vision_mod_challenges/blob/master/assets/images/Snipaste_2021-01-26_14-57-51.png)
+![](https://github.com/Shiina18/tactics_ogre_one_vision_mod_challenges/blob/master/assets/images/Snipaste_2021-01-26_14-58-12.png)
