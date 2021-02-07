@@ -23,6 +23,7 @@ You may also want to read [Buffs and Debuffs, and Interactions](https://nichegam
 - Leaden prevents units from being knocked back since its icon seems quite heavy. Watch the video [here](https://www.acfun.cn/v/ac17664467_2) at around 29:20. (2020/8/30)
 - Leaden reduces (physical) evasion by 30% (absolute value). (2020/8/30) raics: About leaden, it reduces melee evasion by 30% and ranged evasion by 40%
 - Stun also reduces evasion, read more on [小ネタ・裏技 - タクティクスオウガ 運命の輪 攻略Wiki](http://masterwiki.net/tacticsogre/?%BE%AE%A5%CD%A5%BF%A1%A6%CE%A2%B5%BB#l4ad1fd8) (2020/9/14)
+- As raics said, the poison damage is scheduled to be dealt every 50RT and is actually dealt when some unit is about to take his turn (the system will check if 50RT passes). (2021/2/8)
 
 ```
 Version: 0.963
