@@ -23,7 +23,7 @@ Follow the [reverse mirror match rules](https://github.com/Shiina18/tactics_ogre
 
 ### Difficult points
 
-The good news is that heal quota is quite high for this battle since there is 3 necros in enemy team, and that enemy casters are squishy.
+The good news is that enemy casters are squishy, and that heal quota is quite high for this battle since there are 3 necros in enemy team.
 
 - Rescue Cressida in time and keep her alive. The fact that she is out of player's control makes life harder.
 - Delay the enemies. According to Obstacle Clause, you may not simply use an obstacle to completely block enemies now.
