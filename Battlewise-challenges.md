@@ -15,7 +15,7 @@ Follow the [5 skill rules](https://github.com/Shiina18/tactics_ogre_one_vision_m
 ### Additional restrictions
 
 - Using Divine Magic is forbidden. (With Nybeth there, darkness prevails.)
-- Bard, Pumpkinhead and Hydra are banned temporarily. Other classes are free to use, as long as they are permitted in the rule.
+- Bard, Pumpkinhead and Hydra are banned temporarily. Other classes are free to use, as long as they are permitted in the rule (Summoner is banned).
 
 ### Optional restrictions
 
