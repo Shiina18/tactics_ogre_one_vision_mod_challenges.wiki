@@ -34,7 +34,6 @@ The good news is that enemy casters are squishy, and that heal quota is quite hi
 
 ### Misc
 
-- Hangedman is counted as Rogue in Reverse Mirror Match Clause, Night Crow = Ninja, Wight = Terror Knight, Uruk = Hoplite, Wraith = Warlock.
-- If you follow reverse mirror match rules, Knight, Warrior, Nerco, Berserker will be banned.
+- If you follow reverse mirror match rules, Night Crow = Ninja, Wight = Terror Knight, Uruk = Hoplite, Wraith = Warlock, and Knight, Warrior, Nerco, Berserker will be banned.
 - Nybeth will retreat when his HP is lower than half.
 - There are 16 summons in total if I didn't make a mistake.
