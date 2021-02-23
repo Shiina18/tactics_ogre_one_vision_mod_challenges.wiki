@@ -1,4 +1,4 @@
-Adapted from https://nichegamescom.files.wordpress.com/2018/10/stats_and_damage.pdf and raics' damage calculator.
+Adapted from raics' [simplified post](https://nichegamescom.files.wordpress.com/2018/10/stats_and_damage.pdf) and the detailed [damage calculator](https://drive.google.com/drive/folders/1T7TupkvrKhnH0HtmU2O_-csqQuYQrjHf).
 
 - **[STR] Strength**
   - 0.9 BASE ATTACK (OFFENSE) with str-based weapons *per point* (0.7 *for equipment bonuses*) the italic part is omitted below
