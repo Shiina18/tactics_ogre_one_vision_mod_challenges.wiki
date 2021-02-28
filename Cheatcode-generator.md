@@ -1,4 +1,4 @@
-I wrote several simple Python scripts to strengthen enemies. Below is one of them.
+I wrote several simple Python scripts to modify stats and strengthen enemies. 
 
 [Tutorial](https://www.youtube.com/watch?v=JczBuTaADOI&list=PLe9SLfIN-tRglEfG7RnN7vex68fE2asdD)
 
