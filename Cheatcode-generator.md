@@ -112,5 +112,13 @@ def unlearn_spells(units):
 unlearn_spells(list(range(1, 51)))
 ```
 
+```
+_C1 Change any char into any job
+_L 0x200E79BC 0x10000003
+_L 0x200E79E0 0x10000003
+_L 0x200FFDAC 0x00000000
+_L 0x200FFDF4 0x57E00005
+```
+
 - [in-battle modification](https://www.tapatalk.com/groups/tactics_ogre_forums/cwcheats-database-t964-s120.html#p31653)
 - [other codes](https://nichegamescom.wordpress.com/2019/04/08/tactics-ogre-cheat-codes/)
