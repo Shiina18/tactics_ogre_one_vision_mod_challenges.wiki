@@ -121,4 +121,5 @@ _L 0x200FFDF4 0x57E00005
 ```
 
 - [in-battle modification](https://www.tapatalk.com/groups/tactics_ogre_forums/cwcheats-database-t964-s120.html#p31653)
+- [weather and prevailing elemental](https://www.tapatalk.com/groups/tactics_ogre_forums/cwcheats-database-t964-s190.html#p31752)
 - [other codes](https://nichegamescom.wordpress.com/2019/04/08/tactics-ogre-cheat-codes/)
