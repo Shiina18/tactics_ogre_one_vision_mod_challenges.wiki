@@ -17,6 +17,7 @@ You may also want to read [Buffs and Debuffs, and Interactions](https://nichegam
 - When a unit is inflicted Slow, his RT is increased by 25% instantly. Then his total RT becomes 125% of the original until slow expires.
 - When a unit is quicken, his RT is decreased by 25% instantly. Then his total RT becomes 75% of the original until quicken expires.
 - Instill element bonus = 0.25 * total damage. It doesn't interact with ele aug.
+  - According to raics, the instill skill also passively reduces the final damage received in that element by 4% per augment rank, in addition to augment reducing the element overhead. (2021/3/5)
 - Curse suppresses Couterhit.
 - Shackle doesn't suppress Counterhit.
 - Leaden invalidates Waterwalk.
