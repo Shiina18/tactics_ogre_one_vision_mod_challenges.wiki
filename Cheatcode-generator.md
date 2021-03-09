@@ -123,3 +123,11 @@ _L 0x200FFDF4 0x57E00005
 - [in-battle modification](https://www.tapatalk.com/groups/tactics_ogre_forums/cwcheats-database-t964-s120.html#p31653)
 - [weather and prevailing elemental](https://www.tapatalk.com/groups/tactics_ogre_forums/cwcheats-database-t964-s190.html#p31752)
 - [other codes](https://nichegamescom.wordpress.com/2019/04/08/tactics-ogre-cheat-codes/)
+
+```
+The most notable skills are:
+0x002D85BA 0x00000010 = RAMPART AURA V
+0x002D85C7 0x00000040 = INVISIBILITY (Cannot be targetted, still vulnerable to AOE)
+0x002D85C8 0x00000008 = INVINCIBLE (Strengthen,Fortify,Spellcraft,and Resistance all-in-one. Same as individual versions of the higher tiers )
+0x002D85C9 0x00000001 = EAGLE EYE II (Passive version of the Eagle Eye Action)
+```
