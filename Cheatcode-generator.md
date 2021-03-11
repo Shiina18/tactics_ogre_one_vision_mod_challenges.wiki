@@ -124,7 +124,7 @@ _L 0x200FFDF4 0x57E00005
 - [weather and prevailing elemental](https://www.tapatalk.com/groups/tactics_ogre_forums/cwcheats-database-t964-s190.html#p31752)
 - [other codes](https://nichegamescom.wordpress.com/2019/04/08/tactics-ogre-cheat-codes/)
 
-```
+```python
 skill_names = {'b3': 'full ward', 'c3': 'invincible', 'c8': 'eagle eye 2'}
 def set_skills(left, right, skill='c3', no=10):
     print(f'_C1 No.{left}-{right-1} units on field skill {no}={skill_names[skill]}')
