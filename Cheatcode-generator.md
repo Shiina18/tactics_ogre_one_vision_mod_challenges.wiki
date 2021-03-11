@@ -125,9 +125,37 @@ _L 0x200FFDF4 0x57E00005
 - [other codes](https://nichegamescom.wordpress.com/2019/04/08/tactics-ogre-cheat-codes/)
 
 ```
-The most notable skills are:
-0x002D85BA 0x00000010 = RAMPART AURA V
-0x002D85C7 0x00000040 = INVISIBILITY (Cannot be targetted, still vulnerable to AOE)
-0x002D85C8 0x00000008 = INVINCIBLE (Strengthen,Fortify,Spellcraft,and Resistance all-in-one. Same as individual versions of the higher tiers )
-0x002D85C9 0x00000001 = EAGLE EYE II (Passive version of the Eagle Eye Action)
+skill_names = {'b3': 'full ward', 'c3': 'invincible', 'c8': 'eagle eye 2'}
+def set_skills(left, right, skill='c3', no=10):
+    print(f'_C1 No.{left}-{right-1} units on field skill {no}={skill_names[skill]}')
+    for i in range(left-1, right-1):
+            loc = hex(0x105401D6 + 0x520*i + 0x6*(no-1))
+            #loc = loc[:2] + '00' + loc[2:]
+            print(f'_L {loc} 0x000000{skill}')
+
+pos = 1
+num = 1
+set_skills(pos, pos+num)
+set_skills(pos, pos+num, skill='b3', no=9)
+
+def skills_10(left, right):
+    print(f'_C1 No.{left}-{right-1} units on field have 10 skills')
+    for i in range(left-1, right-1):
+            loc = hex(0x005401D4 + 0x520*i)
+            print(f'_L {loc} 0x0000000A')
+
+skills_10(pos, pos+num)
+
+# 54 rampart 5
+# 115 evil deeds: hobble, frighten, slow in area
+# 19e super long ranged aoe
+# b3 full ward
+# be invisibility: cannot be targeted. only prevents AI targeting the unit
+# c3 invincible
+# c8 eagle eye 2
 ```
+
+What does invincible do?
+
+- For physical attack, it's an auto sneak attack with a different multiplier (1.2)
+- to be continued
