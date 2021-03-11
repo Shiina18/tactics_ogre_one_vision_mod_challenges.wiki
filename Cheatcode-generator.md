@@ -158,4 +158,5 @@ skills_10(pos, pos+num)
 What does invincible do? Don't trust people who don't even know the mechanism of damage calculation.
 
 - For physical attack, it's an auto sneak attack with a different multiplier (1.2 instead of 1.3)
-- to be continued
+- For physical def, it's similar. 1.2x toughness and defense.
+- I guess it's similar for magic attack.
