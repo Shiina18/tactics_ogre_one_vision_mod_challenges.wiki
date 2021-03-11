@@ -157,5 +157,5 @@ skills_10(pos, pos+num)
 
 What does invincible do?
 
-- For physical attack, it's an auto sneak attack with a different multiplier (1.2)
+- For physical attack, it's an auto sneak attack with a different multiplier (1.2 instead of 1.3)
 - to be continued
