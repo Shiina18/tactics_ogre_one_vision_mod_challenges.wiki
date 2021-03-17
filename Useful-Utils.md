@@ -74,6 +74,7 @@ regenerate: about 10 times in total
 - Monsters' heights are 3 and can serve as stepping stones (ladder) for allies, so jump skill is essential to make use of this.
 - Monsters can attack 3 height higher units, rather than 2 height higher as normal units.
 - Rampart aura is active on tiles with elve difference <= 3.
+- As bind/shackle/stop overwrite each other, an interesting trick is to use bind to remove shackle/stop on your allies, though I haven't found a chance to apply it.
 
 
 ![](https://github.com/Shiina18/tactics_ogre_one_vision_mod_challenges/blob/master/assets/images/Snipaste_2021-01-26_14-55-40.png)
