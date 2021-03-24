@@ -6,16 +6,16 @@ Compared with common rules, some clauses are modified, and some are just removed
     - Octopus, and the undead.
     - Using Dragonslayer or Beastslayer.
     - Skills that can create obstacles, e.g. Phalanx, Barricade, Jack-o'-Lantern.
+    **You may not use anti-undead weapons to attack the undead, e.g. baldur ones**.
+- **4 Skill Clause** - Every unit can only have up to 4 skills equipped.
+    - It provides very great balance, while maintains features of classes.
 - **Class Clause** 
     - If two units are of the same class, they must not have **any** duplicate skill. 
         - Skills like XX 1, XX 2 are counted as one skill, e.g. Clarity, Rampart. Instill elements are counted as one skill, XX Resonance are one skill.
     - A team cannot have more than 2 units with special (unique) classes in a 8-unit team, and 3 specials in a 10-unit team, 4 in 12-unit. Any wingedman, angel knight is counted as special no matter what class he is.
-- **4 Skill Clause** - Every unit can only have up to 4 skills equipped.
-    - It provides very great balance, while maintains features of classes.
 - **Gear Clause** 
     - Only lv. 1~27 non-legendary gears are allowed to use. Exceptions: lv. 30 cudgels and Lv. 28 bows, xbows are allowed.
     - For accessaries, only 10 kinds of rings are allowed: lv. 1 ones (warrior's ring, defender's ring) and lv. 8 ones (ring of str/vit/.../res/luck).
-    - **You may not use anti-undead weapons to attack the undead, e.g. baldur ones**.
     - Different units may not have the same weapon.
         - For example, if one unit dual equips Ninjato (1H katana), then other units may not equip Ninjato but can equip other 1H katana.
     - Different units may not have the same non-weapon gears with a use effect. For example, only one unit may equip Cloud Shoes.
