@@ -31,5 +31,5 @@ Compared with common rules, some clauses are modified, and some are just removed
 - **Fair-play Clause**
     - Do not abuse Chariot.
     - No Tarot card stat bonus and anything (e.g. food) that could boost stat. And body swapping is not allowed.
-    - No grinding to achieve higher skill ranks than enemies.
+    - No grinding to achieve higher levels and skill ranks than enemies.
     - If a class can learn a skill by himself, then he can't equip the skill if the learning level is higher than class' current level. For example, you can't transfer Clarity 2 to Spellblade at level 18 since Spellblade can learn it at level 21.
