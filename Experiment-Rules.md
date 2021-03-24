@@ -6,7 +6,7 @@ Compared with common rules, some clauses are modified, and some are just removed
     - Octopus, and the undead.
     - Using Dragonslayer or Beastslayer.
     - Skills that can create obstacles, e.g. Phalanx, Barricade, Jack-o'-Lantern.
-    **You may not use anti-undead weapons to attack the undead, e.g. baldur ones**.
+    - **You may not use anti-undead weapons to attack the undead, e.g. baldur ones**.
 - **4 Skill Clause** - Every unit can only have up to 4 skills equipped.
     - It provides very great balance, while maintains features of classes.
 - **Class Clause** 
