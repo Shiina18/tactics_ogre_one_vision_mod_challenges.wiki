@@ -1,6 +1,6 @@
 Easier to track.
 
-Compared with common rules, some clauses are modified, and some are just removed.
+Compared with common rules, some clauses are modified, and some are just removed. Note that Heal, Shutdown clauses are removed. Stop Ward is not banned anymore.
 
 - **Banned**
     - Octopus, and the undead.
