@@ -1,5 +1,7 @@
 Easier to track.
 
+Compared with common rules, some clauses are modified, and some are just removed.
+
 - **Banned**
     - Octopus, and the undead.
     - Using Dragonslayer or Beastslayer.
