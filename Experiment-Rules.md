@@ -29,7 +29,7 @@ Compared with common rules, some clauses are modified, and some are just removed
     - It usually means you have to kill all other enemies, including reinforcements, before killing the boss, making the game much longer and harder.
 - **Incap Clause** - Units shouldn't lose life (hearts): units must be teleported out before he is incapacitated and three countdowns run out.
 - **Fair-play Clause**
-    - No Tarot card stat bonus and anything (e.g. food) that could boost stat.
-    - Body swapping is not allowed.
+    - Do not abuse Chariot.
+    - No Tarot card stat bonus and anything (e.g. food) that could boost stat. And body swapping is not allowed.
     - No grinding to achieve higher skill ranks than enemies.
     - If a class can learn a skill by himself, then he can't equip the skill if the learning level is higher than class' current level. For example, you can't transfer Clarity 2 to Spellblade at level 18 since Spellblade can learn it at level 21.
