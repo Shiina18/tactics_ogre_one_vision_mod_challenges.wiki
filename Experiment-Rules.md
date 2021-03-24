@@ -19,7 +19,7 @@ Compared with common rules, some clauses are modified, and some are just removed
     - Different units may not have the same weapon.
         - For example, if one unit dual equips Ninjato (1H katana), then other units may not equip Ninjato but can equip other 1H katana.
     - Different units may not have the same non-weapon gears with a use effect. For example, only one unit may equip Cloud Shoes.
-- **Interval Heal Clause** - A unit X may only use heals or use consumables when (1) there is an enemy Y doing those moves before X or there is a boss unit doing any main move before X **AND** (2) there is no ally doing those moves between X and the Y.
+- **Interval Heal Clause** - A unit X may only use heals or use consumables when (1) there is an enemy Y doing those moves before X or there is a boss unit doing any main move before X; **AND** (2) there is no ally doing those moves between X and the Y.
     - Heals include any move that recovers HP (e.g. Aegis) and that can revive the undead. **Exception**: Lancet is not included. Drain Heart and moves like that which drain HP from others are not included.
     - Consumables required in Art of War are not counted and free to use, except bombs. Also, **Shiftstone** is free to use.
 	- Main moves include attack, spell, special skill, use effects from gears, consumable. Moves include main moves and skills.
