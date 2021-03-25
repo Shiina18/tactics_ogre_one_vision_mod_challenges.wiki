@@ -24,7 +24,7 @@ Compared with common rules, some clauses are modified, and some are just removed
 - **Incap Clause** - Units shouldn't lose life (hearts): units must be teleported out before he is incapacitated and three countdowns run out.
 - **Interval Heal Clause** - A unit X may only use heals or use consumables when (1) there is an enemy Y doing those moves before X or there is a boss unit doing any main move before X; **AND** (2) there is no ally doing those moves between X and the Y.
     - Heals include any move that recovers HP (e.g. Aegis) and that can revive the undead. **Exception**: Lancet is not included. Drain Heart and moves like that which drain HP from others are not included.
-    - Consumables required in Art of War are not counted and free to use, except bombs. Also, **Shiftstone** is free to use.
+    - Consumables required in Art of War are not counted and free to use, except bombs. Also, **Shiftstone** is free to use. **Using these things are not counted as "using consumables", so you can't use heals/consuambles if enemies use these.**
 	- Main moves include attack, spell, special skill, use effects from gears, consumable. Moves include main moves and skills.
 	- Say A1, A2, A3 are allies, B1, B2 are enemies. Turn order A1, B1 (use heals/consumables), A2 (can use heals/consumables), A3 (cannot if A2 did; can if A2 didn't).
 	- It means you always use fewer heals or consumables than AI. And if you shut down clerics, you might also not have the chance to use heal moves because of that.
