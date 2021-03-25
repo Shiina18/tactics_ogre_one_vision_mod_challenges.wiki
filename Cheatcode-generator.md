@@ -160,3 +160,11 @@ What does invincible do? Don't trust people who don't even know the mechanism of
 - For physical attack, it's an auto sneak attack with a different multiplier (1.2 instead of 1.3)
 - For physical def, it's similar. 1.2x toughness and defense.
 - I guess it's similar for magic attack.
+
+```python
+def learn_all_spells():
+    print('_C1 learn all spells for everyone')
+    for i in range(50):
+        for j in range(10):
+            print(f'_L {hex(0x202D8586 + i*0x48c + j*3)} 0x00FFFFFF')
+```
