@@ -10,6 +10,9 @@ Compared with common rules, some clauses are modified, and some are just removed
     - Using Dragonslayer or Beastslayer.
     - Skills that can create obstacles, e.g. Phalanx, Barricade, Jack-o'-Lantern.
     - **You may not use anti-undead weapons to attack the undead, e.g. baldur ones**.
+
+## When building teams
+
 - **4 Skill Clause** - Every unit can only have up to 4 skills equipped.
     - It provides very great balance, while maintains features of classes.
 - **Class Clause** 
@@ -24,6 +27,9 @@ Compared with common rules, some clauses are modified, and some are just removed
     - Different units may not have the same weapon.
         - For example, if one unit dual equips Ninjato (1H katana), then other units may not equip Ninjato but can equip other 1H katana.
     - Different units may not have the same non-weapon gears with a use effect. For example, only one unit may equip Cloud Shoes.
+
+## When playing
+
 - **Objection Clause** - The objection is always to "vanquish them all".
     - It usually means you have to kill all other enemies, including reinforcements, before killing the boss, making the game much longer and harder.
 - **Incap Clause** - Units shouldn't lose life (hearts): units must be teleported out before he is incapacitated and three countdowns run out.
