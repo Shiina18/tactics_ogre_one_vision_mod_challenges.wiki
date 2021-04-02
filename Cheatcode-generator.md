@@ -344,9 +344,9 @@ def modify():
     m(250, 99, 80)
     # distill life
     # rt shouldn't be modifed since it is linked to mend leaf
-    m(0+264, cost=80)
+    m(0+264, cost=60)
     # aegis
-    m(105+500, cost=60)
+    #m(105+500, cost=60)
 
     # stormbound
     m(17, ran=5)
