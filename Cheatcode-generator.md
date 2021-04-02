@@ -290,8 +290,15 @@ item 35 stopward based on 486393
 117 phalanx
 jack-o-lanten? forgot to test it
 
-discord didn't test
+finisher + 390
+43 from 4892D3 discord 
 shadowbind
+'''
+
+'''
+0x78*i + 0x00457A76
+390 lob boulder
+391 boulder toss
 '''
 
 def modify_helper(num, loc, value):
@@ -318,28 +325,33 @@ def modify():
     print('_C1 modify things')
     # location, RT, MP/TP cost
     # heal
-    m(139, 99, 20, 5)
-    m(140, 99, 50, 5)
-    m(141, 99, 80, 5)
-    m(142, 99, 99, 3)
+    #m(139, 99, 20, 5)
+    #m(140, 99, 50, 5)
+    #m(141, 99, 80, 5)
+    #m(142, 99, 99, 3)
+    m(139, cost=15)
+    m(140, cost=30)
     # major heal
-    m(143, 99, 60, 4)
-    m(144, 99, 99, 3)
-    m(145, 99, 99, 2)
+    #m(143, 99, 60, 4)
+    #m(144, 99, 99, 3)
+    #m(145, 99, 99, 2)
+    m(143, cost=30)
     # renewal
     m(202, cost=60, ran=5)
-    # hp infusion, time of need
+    # hp fusion is not nerfed since it only heals the user
+    # and AI will use it
+    # time of need
     # selfless kiss, virtuous dance, feral remedy
-    heals = [67+500, 113+500,
-             168+500, 133+500, 82+264]
+    # discord
+    heals = [113+500,
+             168+500, 133+500, 82+264,
+             43+390]
     for i in heals:
         m(i, 99)
     # electrify
     m(51, cost=50)
     # purify
     m(69, 99, 50)
-    # harvest
-    m(250, 99, 80)
     # distill life
     # rt shouldn't be modifed since it is linked to mend leaf
     m(0+264, cost=60)
@@ -366,6 +378,14 @@ def modify():
     # grenade
     for i in [97, 115, 155]:
         m(i, cost=40)
+
+    # boulders
+    for i in [390, 391]:    
+        loc = hex(0x78*i + 0x00457A76)[2:]
+        loc = '0'*(8-len(loc)) + loc
+        value = hex(28)[2:]
+        value = '0'*(8-len(value)) + value
+        print(f'_L 0x{loc} 0x{value}')
     
     
 modify()
@@ -380,6 +400,16 @@ def con():
         #value= hex(99)[2:]
         value = '0'*(8-len(value)) + value
         print(f'_L 0x{loc} 0x{value}')
+        
+        loc = hex(0x60*i + 0x0048009C)[2:]
+        #loc = hex(0x60*i + 0x00486393)[2:]
+        loc = '0'*(8-len(loc)) + loc
+        value = hex(0%100)[2:]
+        #value= hex(99)[2:]
+        value = '0'*(8-len(value)) + value
+        print(f'_L 0x{loc} 0x{value}')
+
+        
 
 con()
 ```
