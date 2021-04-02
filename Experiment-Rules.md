@@ -1,8 +1,11 @@
 Easier to track.
 
-Compared with common rules, some clauses are modified, and some are just removed. Note that the complicated Heal, Shutdown, Obstacle clauses are removed. Stop Ward and Revive Stones are not banned anymore.
+Compared with common rules, some clauses are modified, and some are just removed. Note that the complicated Heal, Obstacle clauses are removed. Stop Ward  and Rattle are not banned anymore, and instead they are nerfed by my custom codes.
 
+- **Apply the codes [here](https://github.com/Shiina18/tactics_ogre_one_vision_mod_challenges/wiki/Cheatcode-generator#balance-codes)**. The codes may be updated from time to time. newest: 2021/4/2
 - **Banned**
+    - All consumables except Shiftstone. Grenades are also banned (e.g. Flashband Manual).
+    - Kirin Blowgun (heal).
     - Octopus, and the undead.
     - Using Dragonslayer or Beastslayer.
     - Skills that can create obstacles, e.g. Phalanx, Barricade, Jack-o'-Lantern.
@@ -13,6 +16,18 @@ Compared with common rules, some clauses are modified, and some are just removed
     - If two units are of the same class, they must not have **any** duplicate skill. 
         - Skills like XX 1, XX 2 are counted as one skill, e.g. Clarity, Rampart. Instill elements are counted as one skill, XX Resonance are one skill.
     - A team cannot have more than 2 units with special (unique) classes in a 8-unit team, and 3 specials in a 10-unit team, 4 in 12-unit. Any wingedman, angel knight is counted as special no matter what class he is.
+- **Shutdown Clause** - Player loses immediately if putting a new enemy in shutdown status while there are other enemies already in shutdown status.
+    - Shutdown status is defined as Sleep, Petrify, Shackle and Stop, **Charm and Bewitched**.
+    - It is ok to shutdown multiple units in one action (AOE).
+    - Note that if you have one enemy shutdown, the charmed one might make another shutdown so you lose immediately according to the rule. Be careful.
+- **Fair-play Clause**
+    - Do not abuse Chariot.
+    - No Tarot card stat bonus and anything (e.g. food) that could boost stat. And body swapping is not allowed.
+    - No grinding to achieve higher levels and skill ranks than enemies.
+    - If a class can learn a skill by himself, then he can't equip the skill if the learning level is higher than class' current level. For example, you can't transfer Clarity 2 to Spellblade at level 18 since Spellblade can learn it at level 21.
+
+## Deprecated
+
 - **Gear Clause** 
     - Only lv. 1~27 non-legendary gears are allowed to use. Exceptions: lv. 30 cudgels and Lv. 28 bows, xbows are allowed.
     - For accessaries, only 10 kinds of rings are allowed: lv. 1 ones (warrior's ring, defender's ring) and lv. 8 ones (ring of str/vit/.../res/luck).
@@ -28,8 +43,3 @@ Compared with common rules, some clauses are modified, and some are just removed
 	- Main moves include attack, spell, special skill, use effects from gears, consumable. Moves include main moves and skills.
 	- Say A1, A2, A3 are allies, B1, B2 are enemies. Turn order A1, B1 (use heals/consumables), A2 (can use heals/consumables), A3 (cannot if A2 did; can if A2 didn't).
 	- It means you always use fewer heals or consumables than AI. And if you shut down clerics, you might also not have the chance to use heal moves because of that.
-- **Fair-play Clause**
-    - Do not abuse Chariot.
-    - No Tarot card stat bonus and anything (e.g. food) that could boost stat. And body swapping is not allowed.
-    - No grinding to achieve higher levels and skill ranks than enemies.
-    - If a class can learn a skill by himself, then he can't equip the skill if the learning level is higher than class' current level. For example, you can't transfer Clarity 2 to Spellblade at level 18 since Spellblade can learn it at level 21.
