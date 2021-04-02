@@ -175,7 +175,14 @@ def learn_all_spells():
 
 You should not use any consumable if applying the following codes.
 
-It nerfs heal and some other things, and also remove the consumable requirement for aows.
+- nerf heals, majorly making allowed heals 99RT. So enemies have some good heal options.
+- Draconic Renewal is nerfed gentlely.
+- remove the consumable requirement for aows
+- boulders have 28RT instead
+- shadowbind costs 30TP, stop ward costs 80TP
+- Electriy and Purify cost 50MP.
+- Rattle is nerfed. Stormbond and Sludgebind, which are not restricted, are nerfed gentlely.
+- Though Phalanx is banned for player, it costs 60TP in the hope that AI will consider use other skills more frequently.
 
 It will be tweaked from time to time.
 
