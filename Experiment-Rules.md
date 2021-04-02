@@ -17,7 +17,16 @@ Compared with common rules, some clauses are modified, and some are just removed
         - Skills like XX 1, XX 2 are counted as one skill, e.g. Clarity, Rampart. Instill elements are counted as one skill, XX Resonance are one skill.
     - A team cannot have more than 2 units with special (unique) classes in a 8-unit team, and 3 specials in a 10-unit team, 4 in 12-unit. Any wingedman, angel knight is counted as special no matter what class he is.
 - **New Heal Clause** - You may not have more than 1/3 of your units on the party able to use heal (including renewal) moves.
-    - This is a new clause need tests.
+    - This is a new clause that needs tests.
+- **Gear Clause** 
+    - Only lv. 1~27 non-legendary gears are allowed to use. Exceptions: lv. 30 cudgels and Lv. 28 bows, xbows are allowed.
+    - For accessaries, only 10 kinds of rings are allowed: lv. 1 ones (warrior's ring, defender's ring) and lv. 8 ones (ring of str/vit/.../res/luck).
+    - Different units may not have the same weapon.
+        - For example, if one unit dual equips Ninjato (1H katana), then other units may not equip Ninjato but can equip other 1H katana.
+    - Different units may not have the same non-weapon gears with a use effect. For example, only one unit may equip Cloud Shoes.
+- **Objection Clause** - The objection is always to "vanquish them all".
+    - It usually means you have to kill all other enemies, including reinforcements, before killing the boss, making the game much longer and harder.
+- **Incap Clause** - Units shouldn't lose life (hearts): units must be teleported out before he is incapacitated and three countdowns run out.
 - **Shutdown Clause** - Player loses immediately if putting a new enemy in shutdown status while there are other enemies already in shutdown status.
     - Shutdown status is defined as Sleep, Petrify, Shackle and Stop, **Charm and Bewitched**.
     - It is ok to shutdown multiple units in one action (AOE).
@@ -30,15 +39,6 @@ Compared with common rules, some clauses are modified, and some are just removed
 
 ## Deprecated
 
-- **Gear Clause** 
-    - Only lv. 1~27 non-legendary gears are allowed to use. Exceptions: lv. 30 cudgels and Lv. 28 bows, xbows are allowed.
-    - For accessaries, only 10 kinds of rings are allowed: lv. 1 ones (warrior's ring, defender's ring) and lv. 8 ones (ring of str/vit/.../res/luck).
-    - Different units may not have the same weapon.
-        - For example, if one unit dual equips Ninjato (1H katana), then other units may not equip Ninjato but can equip other 1H katana.
-    - Different units may not have the same non-weapon gears with a use effect. For example, only one unit may equip Cloud Shoes.
-- **Objection Clause** - The objection is always to "vanquish them all".
-    - It usually means you have to kill all other enemies, including reinforcements, before killing the boss, making the game much longer and harder.
-- **Incap Clause** - Units shouldn't lose life (hearts): units must be teleported out before he is incapacitated and three countdowns run out.
 - **Interval Heal Clause** - A unit X may only use heals or use consumables when (1) there is an enemy Y doing those moves before X or there is a boss unit doing any main move before X; **AND** (2) there is no ally doing those moves between X and the Y.
     - Heals include any move that recovers HP (e.g. Aegis) and that can revive the undead. **Exception**: Lancet is not included. Drain Heart and moves like that which drain HP from others are not included.
     - Consumables required in Art of War are not counted and free to use, except bombs. Also, **Shiftstone** is free to use. **Using these things are not counted as "using consumables", so you can't use heals/consuambles if enemies use these.**
