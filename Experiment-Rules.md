@@ -7,6 +7,7 @@ Compared with common rules, some clauses are modified, and some are just removed
 - **Banned**
     - All consumables except Shiftstone. Grenades are also banned (e.g. Flashband Manual).
     - Kirin Blowgun (heal).
+    - Heal 3/4, Allheal 2/3. It means that only Heal 1/2 and Allheal 1 are allowed and they are nerfed.
     - Octopus, and the undead.
     - Using Dragonslayer or Beastslayer.
     - Skills that can create obstacles, e.g. Phalanx, Barricade, Jack-o'-Lantern.
@@ -20,7 +21,8 @@ Compared with common rules, some clauses are modified, and some are just removed
     - If two units are of the same class, they must not have **any** duplicate skill. 
         - Skills like XX 1, XX 2 are counted as one skill, e.g. Clarity, Rampart. Instill elements are counted as one skill, XX Resonance are one skill.
     - A team cannot have more than 2 units with special (unique) classes in a 8-unit team, and 3 specials in a 10-unit team, 4 in 12-unit. Any wingedman, angel knight is counted as special no matter what class he is.
-- **New Heal Clause** - You may not have more than 1/3 of your units on the party able to use heal (including renewal) moves.
+- **New Heal Clause** - You may not have more than 1/3 of your units on the party able to use heal (including renewal) moves, and you may only have one unit on the party able to use Heal/Allheal.
+    - For example, if a cleric equips Divine Magic, then no matter he learns Heal or not, he is "able" to use Heal. If he doesn't equip Divine Magic, then it doesn't count.
     - Lancet (Dark HP to HP) is not counted as heal moves. Drain Heart (Dark) and moves like that which drain HP from others are not counted.
     - This is a new clause that needs tests.
 - **Gear Clause** 
