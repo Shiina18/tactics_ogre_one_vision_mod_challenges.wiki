@@ -175,7 +175,7 @@ def learn_all_spells():
 
 You should not use any consumable if applying the following codes.
 
-- nerf heals, majorly making allowed heals 99RT. So enemies have some good heal options.
+- nerf heals, majorly making allowed heals 99RT. So enemies have some good heal options exclusively.
 - Draconic Renewal is nerfed gentlely.
 - remove the consumable requirement for aows
 - boulders have 28RT instead
