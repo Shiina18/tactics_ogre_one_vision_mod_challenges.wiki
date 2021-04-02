@@ -180,7 +180,7 @@ It nerfs heal and some other things, and also remove the consumable requirement 
 It will be tweaked from time to time.
 
 ```
-_C1 modify things
+_C1 modify things 0403
 _L 0x004834b3 0x00000063
 _L 0x104834b8 0x00000014
 _L 0x004834be 0x00000005
@@ -209,6 +209,7 @@ _L 0x0048e673 0x00000063
 _L 0x0048fb13 0x00000063
 _L 0x0048edf3 0x00000063
 _L 0x00488253 0x00000063
+_L 0x0048a2f3 0x00000063
 _L 0x104813b8 0x00000032
 _L 0x00481a73 0x00000063
 _L 0x10481a78 0x00000032
