@@ -16,6 +16,8 @@ Compared with common rules, some clauses are modified, and some are just removed
     - If two units are of the same class, they must not have **any** duplicate skill. 
         - Skills like XX 1, XX 2 are counted as one skill, e.g. Clarity, Rampart. Instill elements are counted as one skill, XX Resonance are one skill.
     - A team cannot have more than 2 units with special (unique) classes in a 8-unit team, and 3 specials in a 10-unit team, 4 in 12-unit. Any wingedman, angel knight is counted as special no matter what class he is.
+- **New Heal Clause** - You may not have more than 1/3 of your units on the party able to use heal (including renewal) moves.
+    - This is a new clause need tests.
 - **Shutdown Clause** - Player loses immediately if putting a new enemy in shutdown status while there are other enemies already in shutdown status.
     - Shutdown status is defined as Sleep, Petrify, Shackle and Stop, **Charm and Bewitched**.
     - It is ok to shutdown multiple units in one action (AOE).
