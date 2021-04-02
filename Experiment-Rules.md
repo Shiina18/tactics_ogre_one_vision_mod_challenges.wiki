@@ -21,6 +21,7 @@ Compared with common rules, some clauses are modified, and some are just removed
         - Skills like XX 1, XX 2 are counted as one skill, e.g. Clarity, Rampart. Instill elements are counted as one skill, XX Resonance are one skill.
     - A team cannot have more than 2 units with special (unique) classes in a 8-unit team, and 3 specials in a 10-unit team, 4 in 12-unit. Any wingedman, angel knight is counted as special no matter what class he is.
 - **New Heal Clause** - You may not have more than 1/3 of your units on the party able to use heal (including renewal) moves.
+    - Lancet (Dark HP to HP) is not counted as heal moves. Drain Heart (Dark) and moves like that which drain HP from others are not counted.
     - This is a new clause that needs tests.
 - **Gear Clause** 
     - Only lv. 1~27 non-legendary gears are allowed to use. Exceptions: lv. 30 cudgels and Lv. 28 bows, xbows are allowed.
