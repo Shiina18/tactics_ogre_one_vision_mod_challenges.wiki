@@ -2,7 +2,7 @@ Easier to track.
 
 Compared with common rules, some clauses are modified, and some are just removed. Note that the complicated Heal, Obstacle clauses are removed. Stop Ward  and Rattle are not banned anymore, and instead they are nerfed by my custom codes.
 
-- **Apply the codes [here](https://github.com/Shiina18/tactics_ogre_one_vision_mod_challenges/wiki/Cheatcode-generator#balance-codes)**. The codes may be updated from time to time. newest: 2021/4/2
+- **Apply the codes [here](https://github.com/Shiina18/tactics_ogre_one_vision_mod_challenges/wiki/Cheatcode-generator#balance-codes)**. The codes may be updated from time to time. Check the timestamp there for the newest code.
    - It nerfs heal and some other things, and also remove the consumable requirement for aows.
 - **Banned**
     - All consumables except Shiftstone. Grenades are also banned (e.g. Flashband Manual).
