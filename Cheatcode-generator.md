@@ -168,3 +168,160 @@ def learn_all_spells():
         for j in range(10):
             print(f'_L {hex(0x202D8586 + i*0x48c + j*3)} 0x00FFFFFF')
 ```
+
+## Balance codes
+
+2021/4/2
+
+You should not use any consumable if applying the following codes.
+
+It nerfs heal and some other things, and also remove the consumable requirement for aows.
+
+It will be tweaked from time to time.
+
+```python
+'''
+17 35 53... 107 stormbound...timestop
+128 oblivion
+
+69 purify
+139-145 heal..allheal3
+
+202 Renweal
+203 Protection
+250 harvest dance
+
+51 electrify
+
+97 flashbang
+115 tear gas
+155 mustard bomb
+240 shadowbind
+242 monkey
+243 stride
+244 body swap
+245 garrotte
+246 paralysis
+
+'''
+
+
+'''
+48BC13
+69 fated circle
+item 9 bullseye based on 486393
+67 HP infusion
+105 aegis
+item 0 distill life based on 486393
+113 time of need
+168 selfless kiss
+133 virtuous dance
+item 82 feral remedy based on 486393
+
+89 fearful impact
+102 beastslayer
+91 dragonslayer
+46 fell seal
+item 35 stopward based on 486393
+77 torinoko
+106 booby trap
+169 vampiric kiss
+
+100 barricade
+71 palladium
+117 phalanx
+jack-o-lanten? forgot to test it
+
+discord didn't test
+shadowbind
+'''
+
+def modify_helper(num, loc, value):
+    loc = hex(0x60*num + loc)[2:]
+    loc = '0'*(8-len(loc)) + loc
+    value = hex(value%100)[2:]
+    value = '0'*(8-len(value)) + value
+    print(f'_L 0x{loc} 0x{value}')
+
+def m(num, rt=None, cost=None, ran=None):
+    # item + 264
+    # skill + 500
+    if rt is not None:
+        modify_helper(num, 0x00480093, rt)
+    if cost is not None:
+        modify_helper(num, 0x10480098, cost)
+    if ran is not None:
+        # note that 5 means 4 range in real
+        modify_helper(num, 0x0048009E, ran)
+        
+        
+
+def modify():
+    print('_C1 modify things')
+    # location, RT, MP/TP cost
+    # heal
+    m(139, 99, 20, 5)
+    m(140, 99, 50, 5)
+    m(141, 99, 80, 5)
+    m(142, 99, 99, 3)
+    # major heal
+    m(143, 99, 60, 4)
+    m(144, 99, 99, 3)
+    m(145, 99, 99, 2)
+    # renewal
+    m(202, cost=60, ran=5)
+    # hp infusion, time of need
+    # selfless kiss, virtuous dance, feral remedy
+    heals = [67+500, 113+500,
+             168+500, 133+500, 82+264]
+    for i in heals:
+        m(i, 99)
+    # electrify
+    m(51, cost=50)
+    # purify
+    m(69, 99, 50)
+    # harvest
+    m(250, 99, 80)
+    # distill life
+    # rt shouldn't be modifed since it is linked to mend leaf
+    m(0+264, cost=80)
+    # aegis
+    m(105+500, cost=60)
+
+    # stormbound
+    m(17, ran=5)
+    # rattle
+    m(17+18*2, 99, ran=3)
+    # sludgebind
+    m(17+18*3, ran=5)
+
+    # barricade
+    #m(100+500, cost=60)
+    # phalanx
+    m(117+500, cost=60)
+
+    # stopward
+    m(35+264, cost=80)
+
+    # shadowbind
+    m(240, cost=30)
+    # grenade
+    for i in [97, 115, 155]:
+        m(i, cost=40)
+    
+    
+modify()
+
+def con():
+    print('_C1 no consumables required')
+    for i in [97, 115, 155, 240] + list(range(242, 247)):
+        loc = hex(0x60*i + 0x1048009A)[2:]
+        #loc = hex(0x60*i + 0x00486393)[2:]
+        loc = '0'*(8-len(loc)) + loc
+        value = hex(0%100)[2:]
+        #value= hex(99)[2:]
+        value = '0'*(8-len(value)) + value
+        print(f'_L 0x{loc} 0x{value}')
+
+con()
+```
