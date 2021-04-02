@@ -2,11 +2,13 @@ Easier to track.
 
 Compared with common rules, some clauses are modified, and some are just removed. Note that the complicated Heal, Obstacle clauses are removed. Stop Ward  and Rattle are not banned anymore, and instead they are nerfed by my custom codes.
 
+Endgame options are not considered yet.
+
 - **Apply the codes [here](https://github.com/Shiina18/tactics_ogre_one_vision_mod_challenges/wiki/Cheatcode-generator#balance-codes)**. The codes may be updated from time to time. Check the timestamp there for the newest code.
    - It nerfs heal and some other things, and also remove the consumable requirement for aows.
 - **Banned**
     - All consumables except Shiftstone. Grenades are also banned (e.g. Flashband Manual).
-    - Kirin Blowgun (heal).
+    - Harvest Dance. Kirin Blowgun (heal).
     - Heal 3/4, Allheal 2/3. It means that only Heal 1/2 and Allheal 1 are allowed and they are nerfed.
     - Octopus, and the undead.
     - Using Dragonslayer or Beastslayer.
