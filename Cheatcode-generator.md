@@ -185,7 +185,7 @@ Used for rules [here](https://github.com/Shiina18/tactics_ogre_one_vision_mod_ch
 
 2021/4/2
 
-- Heal 1 99RT 40MP. Note that the player can only use Heal 1, so enemies have cheap and strong heals exclusively.
+- Heal 1 99RT 40MP 5RANGE. Note that the player can only use Heal 1, so enemies have cheap and strong heals exclusively.
 - Draconic Renewal 99RT 50MP 3RANGE.
 - Kirin Blowgun 12WT 99RT 1RANGE.
 - Remove the consumable requirement for aows.
@@ -202,6 +202,7 @@ It will be tweaked from time to time.
 _C1 modify things 0404 2.5
 _L 0x004834b3 0x00000063
 _L 0x104834b8 0x00000028
+_L 0x004834be 0x00000006
 _L 0x10484c58 0x00000032
 _L 0x00484c5e 0x00000004
 _L 0x0048e673 0x00000063
