@@ -179,18 +179,17 @@ You should not use any consumable if applying the following codes.
 - Draconic Renewal is nerfed gentlely.
 - remove the consumable requirement for aows
 - boulders have 28RT instead
-- shadowbind costs 30TP, stop ward costs 80TP, distill life costs 60TP.
+- shadowbind costs 30TP, stop ward costs 80TP, distill life costs 50TP.
 - Electriy and Purify cost 50MP.
 - Rattle is nerfed. Stormbond and Sludgebind, which are not restricted, are nerfed gentlely.
 
 It will be tweaked from time to time.
 
 ```
-_C1 modify things
+_C1 modify things 0404
 _L 0x104834b8 0x0000000f
 _L 0x10483518 0x0000001e
-_L 0x10483638 0x0000001e
-_L 0x10484c58 0x0000003c
+_L 0x10484c58 0x00000032
 _L 0x00484c5e 0x00000005
 _L 0x0048e673 0x00000063
 _L 0x0048fb13 0x00000063
@@ -200,7 +199,7 @@ _L 0x0048a2f3 0x00000063
 _L 0x104813b8 0x00000032
 _L 0x00481a73 0x00000063
 _L 0x10481a78 0x00000032
-_L 0x10486398 0x0000003c
+_L 0x10486398 0x00000032
 _L 0x004806fe 0x00000005
 _L 0x00481473 0x00000063
 _L 0x0048147e 0x00000003
