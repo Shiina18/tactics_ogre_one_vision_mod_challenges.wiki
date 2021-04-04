@@ -9,7 +9,7 @@ Endgame options are not considered yet. Designed for around lv. 20, which is the
 - **Apply the codes [here](https://github.com/Shiina18/tactics_ogre_one_vision_mod_challenges/wiki/Cheatcode-generator#balance-codes)**. The codes may be updated from time to time. Check the timestamp there for the newest code.
 - **Banned**
     - All consumables except Shiftstone. Grenades are also banned (e.g. Flashband Manual).
-    - **Harvest Dance**, Circle of Life (Song). **Kirin Blowgun** (heal).
+    - **Harvest Dance**, Circle of Life (Song).
     - Heal 2/3/4, Allheal 1/2/3. It means that only **Heal 1** is allowed and it is nerfed.
     - Octopus, and the undead.
     - Using Dragonslayer or Beastslayer.
