@@ -26,7 +26,7 @@ Endgame options are not considered yet. Designed for around lv. 20, which is the
         - Skills like XX 1, XX 2 are counted as one skill, e.g. Clarity, Rampart. Instill elements are counted as one skill, XX Resonance are one skill.
     - A team cannot have more than 1 units with special (unique) classes in a 8-unit team, and 2 specials in a 10-unit team, 3 in 12-unit, 0 in 6-unit. Any wingedman, angel knight is counted as special no matter what class he is.
 - **New Heal Clause** - You may not have more than 2N + 1 units on the party able to use heal moves, where N = min(2, # of clerics and necros on the enemy team).
-    - Heal moves include anything that recovers HP, like Aegis, HP Infusion, Devour, **Drain Heart** and moves like that which drain HP from others.
+    - Heal moves include anything that recovers HP, like **Aegis**, HP Infusion, Devour, **Drain Heart** and moves like that which drain HP from others.
     - Lancet is not counted as heal moves.
     - This is a new clause that needs tests.
 - **Gear Clause** 
