@@ -196,9 +196,10 @@ You should not use any consumable if applying the following codes.
 It will be tweaked from time to time.
 
 ```
-_C1 modify things 0404
+_C1 modify things 0404 2.0
 _L 0x004834b3 0x00000063
 _L 0x104834b8 0x00000014
+_L 0x004834be 0x00000006
 _L 0x10484c58 0x00000032
 _L 0x00484c5e 0x00000005
 _L 0x0048e673 0x00000063
