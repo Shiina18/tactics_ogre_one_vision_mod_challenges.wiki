@@ -183,16 +183,14 @@ ai(1, 1+28)
 
 Used for rules [here](https://github.com/Shiina18/tactics_ogre_one_vision_mod_challenges/wiki/Experiment-Rules).
 
-2021/4/2
-
 - Heal 1 99RT 40MP 5RANGE. Note that the player can only use Heal 1, so enemies have cheap and strong heals exclusively.
 - 99RT: Time of Need, Selfless Kiss, Virtuous Dance, Feral Remedy
-- Draconic Renewal 99RT 50MP 3RANGE.
+- Draconic Renewal 99RT 60MP 4RANGE.
 - Kirin Blowgun 30WT 99RT 1RANGE.
 - Remove the consumable requirement for aows.
 - Shadowbind costs 30TP (to prevent AI spamming), Escalade and Waterstep cost 20TP (since only the player uses them).
 - Stop Ward costs 80TP, Distill Life costs 50TP.
-- Electriy 50MP. Purify 99RT 50MP.
+- Electriy 50MP. Purify 99RT 60MP.
 - Rattle 99RT 2RANGE. 
 - Stormbond and Sludgebind 4RANGE
 - Buff: boulders have 28RT, Summon Darkness costs 10MP
@@ -200,12 +198,12 @@ Used for rules [here](https://github.com/Shiina18/tactics_ogre_one_vision_mod_ch
 It will be tweaked from time to time.
 
 ```
-_C1 modify things 0404 2.7
+_C1 modify things 0404 2.9
 _L 0x004834b3 0x00000063
 _L 0x104834b8 0x00000028
 _L 0x004834be 0x00000006
-_L 0x10484c58 0x00000032
-_L 0x00484c5e 0x00000004
+_L 0x10484c58 0x0000003c
+_L 0x00484c5e 0x00000005
 _L 0x0048e673 0x00000063
 _L 0x0048fb13 0x00000063
 _L 0x0048edf3 0x00000063
@@ -213,7 +211,7 @@ _L 0x00488253 0x00000063
 _L 0x0048a2f3 0x00000063
 _L 0x104813b8 0x00000032
 _L 0x00481a73 0x00000063
-_L 0x10481a78 0x00000032
+_L 0x10481a78 0x0000003c
 _L 0x10486398 0x00000032
 _L 0x004806fe 0x00000005
 _L 0x00481473 0x00000063
