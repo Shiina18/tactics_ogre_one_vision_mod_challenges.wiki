@@ -4,6 +4,8 @@ Compared with common rules, some clauses are modified, and some are just removed
 
 Endgame options are not considered yet.
 
+2021/4/4
+
 - **Apply the codes [here](https://github.com/Shiina18/tactics_ogre_one_vision_mod_challenges/wiki/Cheatcode-generator#balance-codes)**. The codes may be updated from time to time. Check the timestamp there for the newest code.
 - **Banned**
     - All consumables except Shiftstone. Grenades are also banned (e.g. Flashband Manual).
