@@ -15,6 +15,7 @@ Endgame options are not considered yet. Designed for around lv. 20, which is the
     - Using Dragonslayer or Beastslayer.
     - Skills that can create obstacles, e.g. Phalanx, Barricade, Jack-o'-Lantern.
     - **You may not use anti-undead weapons to attack the undead, e.g. baldur ones**.
+    - Prodigize (Spendthrift) and Breed Suspicion (Paranoia). They were enemy exclusive.
 
 ## When building teams
 
