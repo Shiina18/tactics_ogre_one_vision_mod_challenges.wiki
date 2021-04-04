@@ -8,7 +8,7 @@ Endgame options are not considered yet.
 - **Banned**
     - All consumables except Shiftstone. Grenades are also banned (e.g. Flashband Manual).
     - **Harvest Dance**, Circle of Life (Song). **Kirin Blowgun** (heal).
-    - Heal 2/3/4, Allheal 1/2/3. It means that only **Heal 1** is allowed and they are nerfed gentlely.
+    - Heal 2/3/4, Allheal 1/2/3. It means that only **Heal 1** is allowed and it is nerfed.
     - Octopus, and the undead.
     - Using Dragonslayer or Beastslayer.
     - Skills that can create obstacles, e.g. Phalanx, Barricade, Jack-o'-Lantern.
