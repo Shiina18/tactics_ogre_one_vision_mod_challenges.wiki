@@ -181,22 +181,24 @@ ai(1, 1+28)
 
 ## Balance codes
 
+Used for rules [here](https://github.com/Shiina18/tactics_ogre_one_vision_mod_challenges/wiki/Experiment-Rules).
+
 2021/4/2
 
-- Heal 1 99RT 40MP
+- Heal 1 99RT 40MP. Note that the player can only use Heal 1, so enemies have cheap and strong heals exclusively.
 - Draconic Renewal 99RT 50MP 3RANGE.
 - Remove the consumable requirement for aows.
-- Shadowbind costs 30TP, Escalade and Waterstep cost 20TP.
+- Shadowbind costs 30TP (to prevent AI spamming), Escalade and Waterstep cost 20TP (since only the player uses them).
 - Stop Ward costs 80TP, Distill Life costs 50TP.
 - Electriy 50MP. Purify 99RT 50MP.
 - Rattle 99RT 2RANGE. 
 - Stormbond and Sludgebind 4RANGE
-- Buff: boulders have 28RT 
+- Buff: boulders have 28RT, Summon Darkness costs 10MP
 
 It will be tweaked from time to time.
 
 ```
-_C1 modify things 0404 2.2
+_C1 modify things 0404 2.3
 _L 0x004834b3 0x00000063
 _L 0x104834b8 0x00000028
 _L 0x10484c58 0x00000032
@@ -221,6 +223,7 @@ _L 0x10485bb8 0x00000014
 _L 0x104824f8 0x00000028
 _L 0x10482bb8 0x00000028
 _L 0x10483ab8 0x00000028
+_L 0x104854f8 0x0000000a
 _L 0x00463146 0x0000001c
 _L 0x004631be 0x0000001c
 _C1 no consumables required
