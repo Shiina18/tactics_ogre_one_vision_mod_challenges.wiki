@@ -2,7 +2,7 @@ Easier to track.
 
 Compared with common rules, some clauses are modified, and some are just removed. Note that the complicated Heal, Obstacle clauses are removed. Stop Ward and Rattle are not banned anymore, and instead they are nerfed by my custom codes.
 
-Endgame options are not considered yet.
+Endgame options are not considered yet. Designed for around lv. 20, which is the most interesting level interval.
 
 2021/4/4
 
