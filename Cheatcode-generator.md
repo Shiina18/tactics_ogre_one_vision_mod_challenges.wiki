@@ -169,6 +169,16 @@ def learn_all_spells():
             print(f'_L {hex(0x202D8586 + i*0x48c + j*3)} 0x00FFFFFF')
 ```
 
+```python
+def ai(left, right):
+    print(f'_C1 control No.{left}-{right-1} units on field')
+    for i in range(left-1, right-1):
+        loc = hex(0x00540183 + 0x520*i)[2:]
+        loc = '0'*(8-len(loc)) + loc
+        print(f'_L {loc} 0x00000000')
+ai(1, 1+28)
+```
+
 ## Balance codes
 
 2021/4/2
