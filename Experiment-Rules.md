@@ -22,9 +22,7 @@ Endgame options are not considered yet.
     - If two units are of the same class, they must not have **any** duplicate skill. 
         - Skills like XX 1, XX 2 are counted as one skill, e.g. Clarity, Rampart. Instill elements are counted as one skill, XX Resonance are one skill.
     - A team cannot have more than 2 units with special (unique) classes in a 8-unit team, and 3 specials in a 10-unit team, 4 in 12-unit. Any wingedman, angel knight is counted as special no matter what class he is.
-- **New Heal Clause** 
-    1. You may not have more than 1/3 of your units on the party able to use heal (including renewal) moves.
-    2. You may only have one unit on the party to use Heal/Allheal if there are at least two clerics or necromancers on the enemy team. You may not have any unit to use Heal/Allheal if there are less than two clerics or necromancers on the enemy team.
+- **New Heal Clause** - You may not have more than (N-1)/3 of your units on the party able to use heal (including renewal) moves, where N = min(2, # of clerics and necros on the enemy team).
     - Lancet (Dark HP to HP) is not counted as heal moves. Drain Heart (Dark) and moves like that which drain HP from others are not counted.
     - This is a new clause that needs tests.
 - **Gear Clause** 
