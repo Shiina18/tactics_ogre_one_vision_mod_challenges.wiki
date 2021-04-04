@@ -197,12 +197,12 @@ Used for rules [here](https://github.com/Shiina18/tactics_ogre_one_vision_mod_ch
 Buff: boulders have 28RT, Summon Darkness costs 10MP
 
 - Prodigize (Spendthrift) and Breed Suspicion (Paranoia) 30RT 20MP
-- Tainted Love 50RT 30MP
+- Life Force 30RT 30MP
 
 It will be tweaked from time to time.
 
 ```
-_C1 modify things 0404 3.1
+_C1 modify things 0404 3.2
 _L 0x004834b3 0x00000063
 _L 0x104834b8 0x00000028
 _L 0x004834be 0x00000006
@@ -229,12 +229,12 @@ _L 0x104824f8 0x00000028
 _L 0x10482bb8 0x00000028
 _L 0x10483ab8 0x00000028
 _L 0x104854f8 0x0000000a
-_L 0x004851f3 0x00000032
-_L 0x104851f8 0x0000001e
 _L 0x00485253 0x0000001e
 _L 0x10485258 0x00000014
 _L 0x004852b3 0x0000001e
 _L 0x104852b8 0x00000014
+_L 0x00485373 0x0000001e
+_L 0x10485378 0x0000001e
 _L 0x00463146 0x0000001c
 _L 0x004631be 0x0000001c
 _L 0x00460a5e 0x00000063
