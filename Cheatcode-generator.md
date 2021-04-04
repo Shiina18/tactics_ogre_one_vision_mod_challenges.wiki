@@ -183,20 +183,20 @@ ai(1, 1+28)
 
 2021/4/2
 
-You should not use any consumable if applying the following codes.
-
-- nerf heals, majorly making allowed heals 99RT. So enemies have some good heal options exclusively.
-- Draconic Renewal is nerfed gentlely.
-- remove the consumable requirement for aows
-- boulders have 28RT instead
-- shadowbind costs 30TP, stop ward costs 80TP, distill life costs 50TP.
-- Electriy and Purify cost 50MP.
-- Rattle is nerfed. Stormbond and Sludgebind, which are not restricted, are nerfed gentlely.
+- Heal 1 99RT 40MP
+- Draconic Renewal 99RT 50MP 3RANGE.
+- Remove the consumable requirement for aows.
+- Shadowbind costs 30TP, Escalade and Waterstep cost 20TP.
+- Stop Ward costs 80TP, Distill Life costs 50TP.
+- Electriy 50MP. Purify 99RT 50MP.
+- Rattle 99RT 2RANGE. 
+- Stormbond and Sludgebind 4RANGE
+- Buff: boulders have 28RT 
 
 It will be tweaked from time to time.
 
 ```
-_C1 modify things 0404 2.1
+_C1 modify things 0404 2.2
 _L 0x004834b3 0x00000063
 _L 0x104834b8 0x00000028
 _L 0x10484c58 0x00000032
@@ -216,6 +216,8 @@ _L 0x0048147e 0x00000003
 _L 0x00481b3e 0x00000005
 _L 0x104870b8 0x00000050
 _L 0x10485a98 0x0000001e
+_L 0x10485b58 0x00000014
+_L 0x10485bb8 0x00000014
 _L 0x104824f8 0x00000028
 _L 0x10482bb8 0x00000028
 _L 0x10483ab8 0x00000028
