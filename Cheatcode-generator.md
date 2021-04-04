@@ -186,11 +186,12 @@ Used for rules [here](https://github.com/Shiina18/tactics_ogre_one_vision_mod_ch
 2021/4/2
 
 - Heal 1 99RT 40MP 5RANGE. Note that the player can only use Heal 1, so enemies have cheap and strong heals exclusively.
+- 99RT: Time of Need, Selfless Kiss, Virtuous Dance, Feral Remedy
 - Draconic Renewal 99RT 50MP 3RANGE.
-- Kirin Blowgun 12WT 99RT 1RANGE.
+- Kirin Blowgun 30WT 99RT 1RANGE.
 - Remove the consumable requirement for aows.
 - Shadowbind costs 30TP (to prevent AI spamming), Escalade and Waterstep cost 20TP (since only the player uses them).
-- Stop Ward costs 80TP, Distill Life costs 40TP.
+- Stop Ward costs 80TP, Distill Life costs 50TP.
 - Electriy 50MP. Purify 99RT 50MP.
 - Rattle 99RT 2RANGE. 
 - Stormbond and Sludgebind 4RANGE
@@ -199,7 +200,7 @@ Used for rules [here](https://github.com/Shiina18/tactics_ogre_one_vision_mod_ch
 It will be tweaked from time to time.
 
 ```
-_C1 modify things 0404 2.6
+_C1 modify things 0404 2.7
 _L 0x004834b3 0x00000063
 _L 0x104834b8 0x00000028
 _L 0x004834be 0x00000006
@@ -213,7 +214,7 @@ _L 0x0048a2f3 0x00000063
 _L 0x104813b8 0x00000032
 _L 0x00481a73 0x00000063
 _L 0x10481a78 0x00000032
-_L 0x10486398 0x00000028
+_L 0x10486398 0x00000032
 _L 0x004806fe 0x00000005
 _L 0x00481473 0x00000063
 _L 0x0048147e 0x00000003
@@ -231,7 +232,7 @@ _L 0x004631be 0x0000001c
 _L 0x00460a5e 0x00000063
 _L 0x00460a53 0x00000005
 _L 0x00460a54 0x00000001
-_L 0x00460a6c 0x0000000c
+_L 0x00460a6c 0x0000001e
 _C1 no consumables required
 _L 0x104824fa 0x00000000
 _L 0x004824fc 0x00000000
