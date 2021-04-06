@@ -179,6 +179,14 @@ def ai(left, right):
 ai(1, 1+28)
 ```
 
+```
+credit: cryosaur
+_C1 Warren Report advanced features
+//unlock World Tarot and Chaos Frame
+//allow the game to unlock others
+_L 0x702FD60A 0x00000018
+```
+
 ## Balance codes
 
 Used for rules [here](https://github.com/Shiina18/tactics_ogre_one_vision_mod_challenges/wiki/Experiment-Rules).
