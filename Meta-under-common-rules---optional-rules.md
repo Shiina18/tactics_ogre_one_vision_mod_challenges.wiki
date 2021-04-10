@@ -74,7 +74,7 @@ Recall that some common options are banned in Class Clause Plus.
 ## TP control
 
 - Weapons: 1H/2H Katana, Hammer, Sidearm
-- Spells: Frostbite, Drain Power, Abyss, Soul Harvest, Curse (necro), Macabre Dance, Botany Primer
+- Spells: Frostbite, Corrosion, Drain Power, Abyss, Soul Harvest, Curse (necro), Macabre Dance, Botany Primer
 - Fire Dragon
 
 ## MP control
