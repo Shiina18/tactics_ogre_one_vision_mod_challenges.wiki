@@ -198,7 +198,7 @@ Used for rules [here](https://github.com/Shiina18/tactics_ogre_one_vision_mod_ch
 - Shadowbind costs 30TP (to prevent AI spamming), Escalade and Waterstep cost 20TP (since only the player uses them).
 - Stop Ward costs 80TP, Distill Life costs 50TP.
 - Electriy 50MP. Purify 99RT 60MP.
-
+- Fated Circle, Bullseye 40TP.
 
 Buff: 
 
@@ -227,8 +227,8 @@ _L 0x104813b8 0x00000032
 _L 0x00481a73 0x00000063
 _L 0x10481a78 0x0000003c
 _L 0x10486398 0x00000032
-_L 0x1048d5f8 0x00000032
-_L 0x104866f8 0x00000032
+_L 0x1048d5f8 0x00000028
+_L 0x104866f8 0x00000028
 _L 0x1048e078 0x00000014
 _L 0x1048bf78 0x00000014
 _L 0x104870b8 0x00000050
