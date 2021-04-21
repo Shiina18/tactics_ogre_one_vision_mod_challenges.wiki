@@ -51,6 +51,16 @@ Endgame options are not considered yet. Designed for around lv. 20, which is the
     - No grinding to achieve higher levels and skill ranks than enemies.
     - If a class can learn a skill by himself, then he can't equip the skill if the learning level is higher than class' current level. For example, you can't transfer Clarity 2 to Spellblade at level 18 since Spellblade can learn it at level 21.
 
+## Alternative rules
+
+To remove Shutdown Clause the following rules might be used instead.
+
+- **Newly Banned**
+  - Major debuffs are banned: Stormbound, Petrifog, Rattle, Sludgebind, Brimstone, Timestop, Oblivion, Charm, Shackle, Petriburst, Stasis, Tainted Love.
+  - You may not use finishers to inflict guaranteed shutdowns, e.g. rank 4 finisher of bows, rank 2 finisher of 1h katanas.
+  - Skills guaranteed to inflict shutdowns: e.g. Bloody Mary, Fell Seal.
+  - Sleep/Charm fans, and shutdown blowguns.
+
 ## Deprecated
 
 - **Interval Heal Clause** - A unit X may only use heals or use consumables when (1) there is an enemy Y doing those moves before X or there is a boss unit doing any main move before X; **AND** (2) there is no ally doing those moves between X and the Y.
