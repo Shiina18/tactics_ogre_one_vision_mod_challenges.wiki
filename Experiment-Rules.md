@@ -15,6 +15,7 @@ Endgame options are not considered yet. Designed for around lv. 20, which is the
     - Using Dragonslayer or Beastslayer.
     - Skills that can create obstacles, e.g. Phalanx, Barricade, Jack-o'-Lantern.
     - **You may not use anti-undead weapons to attack the undead, e.g. baldur ones**.
+    - Some spells obtained in San Bronsa/POTD: Draconic AOE damage, Soulharvest, Renewal, Protection, Spellguard, Thaumaturgy, Springboard, Teleport, Holy Shield, Martydom; Necros Putrify 2, Tainted Love. So very few Draconics are allowed, and in fact AI only equips those spells.
     - Prodigize (Spendthrift) and Breed Suspicion (Paranoia). They were enemy exclusive.
 
 ## When building teams
