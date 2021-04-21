@@ -193,8 +193,7 @@ Used for rules [here](https://github.com/Shiina18/tactics_ogre_one_vision_mod_ch
 
 - Heal 1 99RT 40MP 5RANGE. Note that the player can only use Heal 1, so enemies have cheap and strong heals exclusively.
 - 99RT: Time of Need, Selfless Kiss, Virtuous Dance, Feral Remedy
-- Draconic Renewal 99RT 60MP 4RANGE.
-- Kirin Blowgun 30WT 99RT 1RANGE.
+- Kirin Blowgun 12WT 99RT 1RANGE.
 - Remove the consumable requirement for aows.
 - Shadowbind costs 30TP (to prevent AI spamming), Escalade and Waterstep cost 20TP (since only the player uses them).
 - Stop Ward costs 80TP, Distill Life costs 50TP.
@@ -202,6 +201,8 @@ Used for rules [here](https://github.com/Shiina18/tactics_ogre_one_vision_mod_ch
 
 
 Buff: 
+
+- Heal 2 costs 10MP for AI to use.
 - Berserk and Sneak Attack cost 20TP.
 - Boulders have 28RT
 - Summon Darkness costs 10MP
@@ -214,6 +215,7 @@ _C1 modify things 0421
 _L 0x004834b3 0x00000063
 _L 0x104834b8 0x00000028
 _L 0x004834be 0x00000006
+_L 0x10483518 0x0000000a
 _L 0x10484c58 0x0000003c
 _L 0x00484c5e 0x00000005
 _L 0x0048e673 0x00000063
@@ -246,7 +248,7 @@ _L 0x004631be 0x0000001c
 _L 0x00460a5e 0x00000063
 _L 0x00460a53 0x00000005
 _L 0x00460a54 0x00000001
-_L 0x00460a6c 0x0000001e
+_L 0x00460a6c 0x0000000c
 _C1 no consumables required
 _L 0x104824fa 0x00000000
 _L 0x004824fc 0x00000000
