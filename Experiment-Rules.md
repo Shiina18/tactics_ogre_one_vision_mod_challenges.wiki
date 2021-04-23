@@ -52,7 +52,7 @@ _L 0x0053FCB4 0x00000000
 - **Objection Clause** - The objection is always to "vanquish them all".
     - It usually means you have to kill all other enemies, including reinforcements, before killing the boss, making the game much longer and harder.
 - **Incap Clause** - Units shouldn't lose life (hearts): units must be teleported out before he is incapacitated and three countdowns run out.
-- **Shutdown Clause** - Player loses immediately if putting a new enemy in shutdown status while there are other enemies already in shutdown status. **See the alternative rules to remove this clause.**
+- **Shutdown Clause** - Player loses immediately if putting a new enemy in shutdown status while there are other enemies already in shutdown status. 
     - Shutdown status is defined as Sleep, Petrify, Shackle and Stop, **Charm and Bewitched**.
     - It is ok to shutdown multiple units in one action (AOE).
     - Note that if you have one enemy shutdown, the charmed one might make another shutdown so you lose immediately according to the rule. Be careful.
@@ -63,16 +63,6 @@ _L 0x0053FCB4 0x00000000
     - If a class can learn a skill by himself, then he can't equip the skill if the learning level is higher than class' current level. For example, you can't transfer Clarity 2 to Spellblade at level 18 since Spellblade can learn it at level 21.
 
 ## Additional clauses
-
-### Shutdowns
-
-To remove Shutdown Clause the following rules might be used instead.
-
-- **Newly Banned**
-  - Major debuffs are banned: Stormbound, Petrifog, Rattle, Sludgebind, Brimstone, Timestop, Oblivion, Charm, Shackle, Petriburst, Stasis, Tainted Love.
-  - You may not use finishers to inflict guaranteed shutdowns, e.g. rank 4 finisher of bows, rank 2 finisher of 1h katanas. Note that it is ok to kill units with those finishers since there will be no status inflicted.
-  - Skills guaranteed to inflict shutdowns on its own: e.g. Bloody Mary, Fell Seal.
-  - Sleep/Charm fans, and shutdown blowguns.
 
 ### Heals and special classes
 
@@ -102,3 +92,11 @@ Note that, for example, a Sybil with Heal is counted as 2.5 units since it is a 
 	- Main moves include attack, spell, special skill, use effects from gears, consumable. Moves include main moves and skills.
 	- Say A1, A2, A3 are allies, B1, B2 are enemies. Turn order A1, B1 (use heals/consumables), A2 (can use heals/consumables), A3 (cannot if A2 did; can if A2 didn't).
 	- It means you always use fewer heals or consumables than AI. And if you shut down clerics, you might also not have the chance to use heal moves because of that.
+
+To remove Shutdown Clause the following rules might be used instead.
+
+- **Newly Banned**
+  - Major debuffs are banned: Stormbound, Petrifog, Rattle, Sludgebind, Brimstone, Timestop, Oblivion, Charm, Shackle, Petriburst, Stasis, Tainted Love.
+  - You may not use finishers to inflict guaranteed shutdowns, e.g. rank 4 finisher of bows, rank 2 finisher of 1h katanas. Note that it is ok to kill units with those finishers since there will be no status inflicted.
+  - Skills guaranteed to inflict shutdowns on its own: e.g. Bloody Mary, Fell Seal.
+  - Sleep/Charm fans, and shutdown blowguns.
