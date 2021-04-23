@@ -23,8 +23,11 @@ The major parameters are as follows. Try using fewer resources.
     - Using Dragonslayer or Beastslayer.
     - Skills that can create obstacles, e.g. Phalanx, Barricade, Jack-o'-Lantern.
     - **You may not use anti-undead weapons to attack the undead, e.g. baldur ones**.
-    - Some spells obtained in San Bronsa/POTD: Draconic AOE damage, Soulharvest, Renewal, Protection, Spellguard, Thaumaturgy, Springboard, Teleport, Holy Shield, Martydom; Necros Putrify 2, Tainted Love. So very few Draconics are allowed, and in fact AI only equips those spells.
-    - Prodigize (Spendthrift) and Breed Suspicion (Paranoia). They were enemy exclusive.
+    - Drop only spells
+        - Draconic: AOE damage, Soul Harvest, Renewal, Protection, Spellguard, Thaumaturgy (purchasable after CODA), Springboard, Teleport, Holy Shield, Martydom. So very few Draconics are allowed, and in fact AI only equips those spells.
+        - Necros: Putrify 2, Frenzy, Tainted Love. **Black Plume is allowed.**
+        - Decay 2
+        - Prodigize (Spendthrift) and Breed Suspicion (Paranoia). They were enemy exclusive.
 
 ## When building teams
 
