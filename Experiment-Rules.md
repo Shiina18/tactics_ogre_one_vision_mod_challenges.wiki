@@ -62,7 +62,7 @@ _L 0x0053FCB4 0x00000000
     - No grinding to achieve higher levels and skill ranks than enemies.
     - If a class can learn a skill by himself, then he can't equip the skill if the learning level is higher than class' current level. For example, you can't transfer Clarity 2 to Spellblade at level 18 since Spellblade can learn it at level 21.
 
-## Alternative rules
+## Additional clauses
 
 ### Shutdowns
 
@@ -83,14 +83,14 @@ M = # of units on the party
 + 0.5 * # of units only able to heal themselves
 ```
 
-M <= maximum number of units allowed in this battle. Try using a team with a smaller M.
+M <= maximum number of units allowed in this battle. Try using a team with a smaller M, especially when there are few clerics on the enemy team.
 
 - "Special" classes include all unique classes and any wingedman (no matter what class), angel knight.
 - Heal moves include anything that recovers HP, like **Aegis**.
 - Heal moves that only recover HP for the user himself are e.g. HP Infusion, Devour, **Drain Heart** and moves like that which drain HP from others.
 - Lancet is not counted as heal moves.
 
-For example, if 12 is allowed, then you may have a team with 10 units where 2 units are able to use heals on others.
+For example, if 12 is allowed in vanilla, then you may have a team with 10 units with generic classes where 2 units are able to use heals on others.
 
 Note that, for example, a Sybil with Heal is counted as 2.5 units since it is a special class and is able to use heals on others; counted as 1.5 units if heal is not learnt.
 
