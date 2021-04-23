@@ -4,6 +4,14 @@ Compared with common rules, some clauses are modified, and some are just removed
 
 Endgame options are not considered yet. Designed for around lv. 20, which is the most interesting level interval.
 
+The major parameters are as follows. Try using fewer resources.
+
+- Number of units on the party
+- Number of units with special classes
+- Level of units
+- Rank of skills for players and enemies
+- Number of units able to use heal moves
+
 2021/4/4
 
 - **Apply the codes [here](https://github.com/Shiina18/tactics_ogre_one_vision_mod_challenges/wiki/Cheatcode-generator#balance-codes)**. The codes may be updated from time to time. Check the timestamp there for the newest code.
@@ -43,7 +51,7 @@ Endgame options are not considered yet. Designed for around lv. 20, which is the
 - **Objection Clause** - The objection is always to "vanquish them all".
     - It usually means you have to kill all other enemies, including reinforcements, before killing the boss, making the game much longer and harder.
 - **Incap Clause** - Units shouldn't lose life (hearts): units must be teleported out before he is incapacitated and three countdowns run out.
-- **Shutdown Clause** - Player loses immediately if putting a new enemy in shutdown status while there are other enemies already in shutdown status.
+- **Shutdown Clause** - Player loses immediately if putting a new enemy in shutdown status while there are other enemies already in shutdown status. **See the alternative rules to remove this clause.**
     - Shutdown status is defined as Sleep, Petrify, Shackle and Stop, **Charm and Bewitched**.
     - It is ok to shutdown multiple units in one action (AOE).
     - Note that if you have one enemy shutdown, the charmed one might make another shutdown so you lose immediately according to the rule. Be careful.
@@ -59,8 +67,8 @@ To remove Shutdown Clause the following rules might be used instead.
 
 - **Newly Banned**
   - Major debuffs are banned: Stormbound, Petrifog, Rattle, Sludgebind, Brimstone, Timestop, Oblivion, Charm, Shackle, Petriburst, Stasis, Tainted Love.
-  - You may not use finishers to inflict guaranteed shutdowns, e.g. rank 4 finisher of bows, rank 2 finisher of 1h katanas.
-  - Skills guaranteed to inflict shutdowns: e.g. Bloody Mary, Fell Seal.
+  - You may not use finishers to inflict guaranteed shutdowns, e.g. rank 4 finisher of bows, rank 2 finisher of 1h katanas. Note that it is ok to kill units with those finishers since there will be no status inflicted.
+  - Skills guaranteed to inflict shutdowns on its own: e.g. Bloody Mary, Fell Seal.
   - Sleep/Charm fans, and shutdown blowguns.
 
 ## Deprecated
