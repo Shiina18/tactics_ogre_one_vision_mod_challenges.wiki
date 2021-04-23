@@ -12,6 +12,11 @@ The major parameters are as follows. Try using fewer resources.
 - Rank of skills for players and enemies
 - Number of units able to use heal moves
 
+```
+_C1 weather always indoor
+_L 0x0053FCB4 0x00000000
+```
+
 2021/4/4
 
 - **Apply the codes [here](https://github.com/Shiina18/tactics_ogre_one_vision_mod_challenges/wiki/Cheatcode-generator#balance-codes)**. The codes may be updated from time to time. Check the timestamp there for the newest code.
@@ -73,6 +78,21 @@ To remove Shutdown Clause the following rules might be used instead.
   - You may not use finishers to inflict guaranteed shutdowns, e.g. rank 4 finisher of bows, rank 2 finisher of 1h katanas. Note that it is ok to kill units with those finishers since there will be no status inflicted.
   - Skills guaranteed to inflict shutdowns on its own: e.g. Bloody Mary, Fell Seal.
   - Sleep/Charm fans, and shutdown blowguns.
+
+To remove some restrictions on the number of units.
+
+```
+M = # of units on the party
++ 0.5 * # of units with special classes
++ # of units able to heals on others
++ 0.5 * # of units only able to heal themselves
+```
+
+M <= maximum number of units allowed in this battle. Try using a team with a smaller M.
+
+For example, if 12 is allowed, then you may have a team with 10 units where 2 units are able to use heals on others.
+
+Note that, for example, a Sybil with Heal is counted as 2.5 units since it is a special class and is able to use heals on others; counted as 1.5 units if heal is not learnt.
 
 ## Deprecated
 
