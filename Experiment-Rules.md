@@ -38,9 +38,8 @@ _L 0x0053FCB4 0x00000000
 
 - **4 Skill Clause** - Every unit can only have up to 4 skills equipped.
     - It provides very great balance, while maintains features of classes.
-- **Class Clause** 
-    - If two units are of the same class, they must not have **any** duplicate skill. 
-        - Skills like XX 1, XX 2 are counted as one skill, e.g. Clarity, Rampart. Instill elements are counted as one skill, XX Resonance are one skill.
+- **Class Clause** - If two units are of the same class, they must not have **any** duplicate skill. 
+    - Skills like XX 1, XX 2 are counted as one skill, e.g. Clarity, Rampart. Instill elements are counted as one skill, XX Resonance are one skill.
 - **Gear Clause** 
     - Only lv. 1~27 non-legendary gears are allowed to use. Exceptions: lv. 30 cudgels and Lv. 28 bows, xbows are allowed.
     - For accessaries, only 10 kinds of rings are allowed: lv. 1 ones (warrior's ring, defender's ring) and lv. 8 ones (ring of str/vit/.../res/luck).
