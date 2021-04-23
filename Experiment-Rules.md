@@ -41,12 +41,6 @@ _L 0x0053FCB4 0x00000000
 - **Class Clause** 
     - If two units are of the same class, they must not have **any** duplicate skill. 
         - Skills like XX 1, XX 2 are counted as one skill, e.g. Clarity, Rampart. Instill elements are counted as one skill, XX Resonance are one skill.
-    - A team cannot have more than 1 units with special (unique) classes in a 8-unit team, and 2 specials in a 10-unit team, 3 in 12-unit, 0 in 6-unit. Any wingedman, angel knight is counted as special no matter what class he is.
-- **New Heal Clause** - You may not have more than N + 0.5 units on the party able to use heal moves, where N = # of clerics and necros on the enemy team. It is not hard restricted, but using fewer units able to heal is recommended.
-    - Heal moves include anything that recovers HP, like **Aegis**.
-    - Heal moves that only recover HP for the user himself are counted as half, e.g. HP Infusion, Devour, **Drain Heart** and moves like that which drain HP from others.
-    - Lancet is not counted as heal moves.
-    - This is a new clause that needs tests.
 - **Gear Clause** 
     - Only lv. 1~27 non-legendary gears are allowed to use. Exceptions: lv. 30 cudgels and Lv. 28 bows, xbows are allowed.
     - For accessaries, only 10 kinds of rings are allowed: lv. 1 ones (warrior's ring, defender's ring) and lv. 8 ones (ring of str/vit/.../res/luck).
@@ -71,6 +65,8 @@ _L 0x0053FCB4 0x00000000
 
 ## Alternative rules
 
+### Shutdowns
+
 To remove Shutdown Clause the following rules might be used instead.
 
 - **Newly Banned**
@@ -79,7 +75,7 @@ To remove Shutdown Clause the following rules might be used instead.
   - Skills guaranteed to inflict shutdowns on its own: e.g. Bloody Mary, Fell Seal.
   - Sleep/Charm fans, and shutdown blowguns.
 
-To remove some restrictions on the number of units.
+### Heals and special classes
 
 ```
 M = # of units on the party
@@ -89,6 +85,11 @@ M = # of units on the party
 ```
 
 M <= maximum number of units allowed in this battle. Try using a team with a smaller M.
+
+- "Special" classes include all unique classes and any wingedman (no matter what class), angel knight.
+- Heal moves include anything that recovers HP, like **Aegis**.
+- Heal moves that only recover HP for the user himself are e.g. HP Infusion, Devour, **Drain Heart** and moves like that which drain HP from others.
+- Lancet is not counted as heal moves.
 
 For example, if 12 is allowed, then you may have a team with 10 units where 2 units are able to use heals on others.
 
