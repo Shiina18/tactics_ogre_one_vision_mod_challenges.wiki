@@ -192,7 +192,6 @@ _L 0x702FD60A 0x00000018
 Used for rules [here](https://github.com/Shiina18/tactics_ogre_one_vision_mod_challenges/wiki/Experiment-Rules).
 
 - Heal 1 60MP 4RANGE. Note that the player can only use Heal 1, so enemies have cheap and strong heals exclusively.
-- 99RT: Time of Need, Selfless Kiss, Virtuous Dance, Feral Remedy
 - Kirin Blowgun 99RT 1RANGE.
 - Remove the consumable requirement for aows.
 - Shadowbind costs 30TP (to prevent AI spamming), Escalade and Waterstep cost 20TP (since only the player uses them).
@@ -204,6 +203,7 @@ Used for rules [here](https://github.com/Shiina18/tactics_ogre_one_vision_mod_ch
 Buff: 
 
 - Heal 2 costs 10MP for AI to use.
+- Aegis 30TP since it is counted as a full heal move now.
 - Berserk and Sneak Attack cost 20TP.
 - Boulders have 28RT
 - Summon Darkness costs 10MP
@@ -212,18 +212,14 @@ Buff:
 It will be tweaked from time to time.
 
 ```
-_C1 modify things 0424
+_C1 modify things 0425
 _L 0x104834b8 0x0000003c
 _L 0x004834be 0x00000005
 _L 0x10483518 0x0000000a
-_L 0x0048e673 0x00000063
-_L 0x0048fb13 0x00000063
-_L 0x0048edf3 0x00000063
-_L 0x00488253 0x00000063
-_L 0x0048a2f3 0x00000063
-_L 0x104813b8 0x00000032
+_L 0x104813b8 0x00000028
 _L 0x10481a78 0x00000050
 _L 0x10486398 0x00000032
+_L 0x1048e378 0x0000001e
 _L 0x004806fe 0x00000005
 _L 0x00481473 0x00000063
 _L 0x0048147e 0x00000003
