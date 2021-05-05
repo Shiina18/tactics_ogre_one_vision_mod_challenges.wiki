@@ -49,7 +49,7 @@ _L 0x0053FCB4 0x00000000
 
 ## When playing
 
-- **Obstacle Clause** - If you have put some obstacles on the battlefield, then (1) you may not use any moves to create new obstacles (2) and you must remove the obstacles before the creator takes his next turn.
+- **Obstacle Clause** - If you have some obstacles left on the battlefield, then (1) you may not create new obstacles (2) and you must remove the obstacles before the creator takes his next turn.
 - **Objection Clause** - The objection is always to "vanquish them all".
     - It usually means you have to kill all other enemies, including reinforcements, before killing the boss, making the game much longer and harder.
 - **Incap Clause** - Units shouldn't lose life (hearts): units must be teleported out before he is incapacitated and three countdowns run out.
