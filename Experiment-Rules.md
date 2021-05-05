@@ -26,7 +26,7 @@ _L 0x0053FCB4 0x00000000
     - Heal 2/3/4, Allheal 1/2/3. It means that only **Heal 1** is allowed and it is nerfed.
     - Octopus, and the undead.
     - Using Dragonslayer or Beastslayer.
-    - Skills that can create obstacles, e.g. Phalanx, Barricade, Jack-o'-Lantern.
+    - ~~Skills that can create obstacles, e.g. Phalanx, Barricade, Jack-o'-Lantern.~~
     - **You may not use anti-undead weapons to attack the undead, e.g. baldur ones**.
     - Drop only spells
         - Draconic: AOE damage, Soul Harvest, Renewal, Protection, Spellguard, Thaumaturgy (purchasable after CODA), Springboard, Teleport, Holy Shield, Martydom. So very few Draconics are allowed, and in fact AI only equips those spells.
@@ -49,6 +49,7 @@ _L 0x0053FCB4 0x00000000
 
 ## When playing
 
+- **Obstacle Clause** - If you have put some obstacles on the battlefield, then (1) you may not use any moves to create new obstacles (2) and you must remove the obstacles before the creator takes his next turn.
 - **Objection Clause** - The objection is always to "vanquish them all".
     - It usually means you have to kill all other enemies, including reinforcements, before killing the boss, making the game much longer and harder.
 - **Incap Clause** - Units shouldn't lose life (hearts): units must be teleported out before he is incapacitated and three countdowns run out.
