@@ -509,3 +509,16 @@ def con():
 
 #con()
 ```
+
+```
+there's a code that unlocks all enemies on every map
+Zeke — 6:39 AM
+its a cheat, and its very silly on some maps
+Zeke — 6:39 AM
+
+_C0 Always Spawn Enemies
+_L 0x20027408 0x00000000
+_L 0x2002740C 0x00000000
+_C0 Spawn Maximum Enemies
+_L 0x200271CC 0x201E0032
+```
